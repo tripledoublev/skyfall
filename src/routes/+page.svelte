@@ -259,10 +259,6 @@
 	{/if}
 
 	<section class="live-physics">
-		<div class="header-overlay">
-			<h1>skyfall</h1>
-			<p>Total Events: {totalEvents.toLocaleString()}</p>
-		</div>
 		<PhysicsEngine bind:this={physics} onemojiClick={handleEmojiClick} onfull={handleFull} />
 	</section>
 
@@ -468,30 +464,6 @@
 		flex-shrink: 0;
 		scroll-snap-align: start;
 		scroll-snap-stop: always;
-	}
-
-	.header-overlay {
-		position: absolute;
-		top: 20px;
-		left: 20px;
-		z-index: 10;
-		background: rgba(255, 255, 255, 0.8);
-		padding: 12px 20px;
-		border-radius: 12px;
-		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
-		pointer-events: none;
-	}
-
-	.header-overlay h1 {
-		margin: 0;
-		font-size: 1.5rem;
-		color: #333;
-	}
-
-	.header-overlay p {
-		margin: 4px 0 0 0;
-		font-size: 0.9rem;
-		color: #666;
 	}
 
 	.history {
